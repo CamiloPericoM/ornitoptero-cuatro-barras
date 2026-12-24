@@ -1,0 +1,52 @@
+ORNITOPTERO - LISTA DE PIEZAS Y TORNILLOS (carpeta 2)
+======================================================
+Peso estimado total: ~258 g | Centro de gravedad: ~28 % de la cuerda de la raiz
+
+PIEZAS DE ESTA CARPETA (todas se imprimen sin soportes, tal como vienen orientadas)
+ PETG (_PTG): 20/21 Largueros (tramo 1 con funda + tramo 2), izq y der
+ PLA:  22 Costillas (4 por ala) | 23 Bordes de fuga (4 por ala) | 25 Poste de amarre
+       26 Porta-bateria | 30 Soporte de cola | 31 Estabilizador (2 mitades) | 32 Deriva
+ Moldes (plantillas para cortar la tela, 0.5 mm): 24 membrana alas (A y B por ala),
+       34 estabilizador (2), 35 deriva
+
+NO SE USA el tramo 3 del fuselaje (la cola va al final del tramo 2).
+
+TORNILLOS
+ Modulo motor (piezas de la carpeta 1)
+  2 x M2.5 x 25 avellanado + 2 tuercas M2.5 ... motor TT a placa trasera
+  2 x M3 x 12 avellanado ...................... placa trasera a rieles de la base
+  3 x M3 x 10 avellanado ...................... tapa frontal a postes
+  1 x M3 x 10 ................................. abrazadera de la base al fuselaje
+ Fuselaje
+  1 x M3 x 10 ................................. union tramo 1 - tramo 2
+ Alas (por cada ala)
+  1 x M3 x 8 (prisionero, arriba de la funda) . aprieta la funda contra el balancin
+  1 x M3 x 12 (punta de la funda) ............. entra al agujero de 3.2 del balancin
+  1 x M3 x 10 ................................. union larguero tramo 1 - tramo 2
+ Poste de amarre: 1 x M3 x 10
+ Porta-bateria:   1 x M3 x 10
+ Cola
+  1 x M3 x 16 ................................. soporte de cola atraviesa la espiga del tramo 2
+  4 x M3 x 8 .................................. mitades del estabilizador a la cuna
+  2 x M3 x 6 .................................. deriva a la placa vertical
+ TOTAL: 2 x M2.5x25 + tuercas | M3: 2x12, 5x10(+2 alas=7), 2x8 alas + 4x8 cola = 6x8, 2x12 alas, 1x16, 2x6
+
+OTROS
+ - Tela ripstop o plastico delgado para alas, estabilizador y deriva (cortar con los moldes)
+ - Pegante (CA / cianoacrilato) para costillas, bordes de fuga y tela
+ - Hilo resistente (kevlar o nylon) del ojal de la costilla 1 al poste de amarre, en cada ala
+ - Cinta velcro para la bateria
+
+ORDEN DE ARMADO SUGERIDO
+ 1. Motor + placa trasera + base, engranes, ejes, tapa, manivelas, bielas y balancines (carpeta 1)
+ 2. Unir tramos 1 y 2 del fuselaje; pasar la abrazadera de la base por el tramo 1
+ 3. Posicion del modulo: el borde delantero de la abrazadera de la base queda a ~155 mm
+    de la punta delantera del tramo 1 (ajustar luego el CG deslizando el modulo)
+ 4. Porta-bateria DELANTE del modulo, su abrazadera a ~75 mm de la punta del tramo 1
+ 5. Largueros: meter la funda en la punta del balancin, tornillo prisionero + tornillo de punta;
+    unir tramo 2; deslizar costillas desde la punta y pegarlas; pegar bordes de fuga
+ 6. Poste de amarre en el tramo 2 a la altura del ojal de la costilla 1; amarrar el hilo
+ 7. Cola al final del tramo 2 (tornillo por la espiga), estabilizador y deriva
+ 8. Pegar la tela cortada con los moldes
+ 9. Comprobar el CG: el avion debe equilibrarse sobre los dedos a ~50 mm detras del
+    borde de ataque del ala (28 % de la cuerda). Corregir moviendo la bateria.

@@ -1,0 +1,14 @@
+# FreeCAD
+*.FCBak
+*.FCStd1
+
+# Python
+__pycache__/
+
+# Generado por cinematica_4barras.py
+simulacion/cinematica_v1.csv
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

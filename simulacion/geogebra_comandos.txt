@@ -1,0 +1,33 @@
+SIMULACION EN GEOGEBRA - MECANISMO DE 4 BARRAS (VERSION 2, FreeCAD)
+Lado izquierdo, unidades en mm, origen entre los dos engranajes de 30 dientes.
+Escribir cada linea en la barra de Entrada de GeoGebra Clasico:
+
+θ = Slider(0°, 360°, 1°)
+O2 = (-15, 0)
+O4 = (-33, 63)
+A = O2 + (9; θ)
+B = Intersect(Circle(A, 63.87), Circle(O4, 19.5), 1)
+manivela = Segment(O2, A)
+biela = Segment(A, B)
+balancin = Segment(O4, B)
+bancada = Segment(O2, O4)
+Punta = O4 + 10 (O4 - B)
+larguero = Segment(O4, Punta)
+γ = Angle(A, B, O4)
+φ = Angle(B - O4)
+G = (θ / 1°, φ / 1°)
+Locus(G, θ)          (ponerlo en la Vista Grafica 2)
+
+NOTAS
+- Con θ = 180° el punto B debe quedar cerca de (-13.5, 63). Si no, cambiar el 1 por 2 en la linea de B.
+- Ala derecha: Reflect(manivela, x = 0), y lo mismo con biela, balancin y larguero.
+- Clic derecho en Punta -> Activar rastro; clic derecho en θ -> Animar.
+- Resultados esperados: carrera del balancin 55.0°; angulo de transmision γ entre 59.5° y 116.0°;
+  ala +25° arriba / -30° abajo respecto a la posicion del modelo.
+- Grabar la pantalla durante la animacion como evidencia.
+
+MEDIDAS (version 2): manivela a = 9, biela b = 63.87, balancin c = 19.5, bancada d = 65.52 mm
+Grashof: s + l = 9 + 65.52 = 74.52 <= p + q = 63.87 + 19.5 = 83.37 -> manivela-balancin
+
+VERSION 1 (Fusion 360), por si se quiere comparar:
+O2 = (-10, 0), O4 = (-22, 42), a = 6, b = 42, c = 13  -> carrera 55.0°, γ 62.0°-119.3°
